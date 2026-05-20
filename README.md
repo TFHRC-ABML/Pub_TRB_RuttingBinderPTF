@@ -4,7 +4,7 @@
 
 [![GitHub License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/TFHRC-ABML/Pub_TRB_RuttingBinderPTF/blob/main/LICENSE)
 
-📄 **[Paper Link (under review, will be out soon)](XXXX)**
+📄 **[Paper](https://journals.sagepub.com/doi/full/10.1177/03611981261432590)**
 
 ### Authors and Contributors
 - *S. Farhad Abdollahi (farhad.abdollahi.ctr@dot.gov)*
@@ -79,12 +79,11 @@ If you use this code or dataset in your research, please cite the following:
 @misc{AbdollahiRutBinder2025,
   title     = {Laboratory Evaluation of the Rutting Performance of Different Lanes at Pavement Testing Facility (PTF) at Asphalt Binder Level},
   author    = {Abdollahi, Seyed Farhad and Jahangiri, Behnam and Leavitt, Aaron and Anderiescu, Adrian},
-  year      = {TBD},
-  month     = {TBD},
+  year      = {2026},
+  month     = {05},
   publisher = {Transportation Research Board},
-  doi       = {XXXXX},
+  doi       = {10.1177/03611981261432590},
   urldate   = {2025-07-27},
-  archiveprefix = {XXX},
   langid    = {english},
   keywords  = {asphalt binder, rutting, high-temperature performance grade (HTPG), MSCR, ZSV, reclaimed asphalt pavement (RAP), recycling agent (RA)}
 }
